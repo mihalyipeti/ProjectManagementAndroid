@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ProjectManagementSystem</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="menu">Menü</string>
+    <string name="settings">Beállítások</string>
+    <string name="projectmanagement">Project Management</string>
+    <string name="logout">Kijelentkezés</string>
+    <string name="login">Bejelentkezés</string>
+    <string name="login_cancelled">Bejelentkezés megszakítva</string>
+    <string name="login_failed">Sikertelen bejelentkezés</string>
+</resources>
